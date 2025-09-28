@@ -12,5 +12,21 @@
     function calculateOvertimePay(hourlyRate,hoursWorked){
         return hoursWorked > 40 ? (hoursWorked-40)*(hourlyRate * 1.5) :0;}
 // Step 5 Taxes
-        function CalculateTaxes(grossPay){
+        function calculateTaxes(grossPay){
             return grossPay * .15;}
+// Step 6 Process Payroll
+         function processPayroll(employees){
+            const basePay = calculateBasePay(employees.hourlyRate,employees.hoursWorked);
+            const overtimePay = calculateOvertimePay(employees.hourlyRate, employees.hoursWorked);
+            const grossPay = basePay + overtimePay;
+            const taxes = calculateTaxes (grossPay);
+            const netPay = grossPay - taxes;
+
+            return{
+                name: employees.name,
+                basePay,
+                overtimePay,
+                grossPay,
+                netPay,
+            };
+         }

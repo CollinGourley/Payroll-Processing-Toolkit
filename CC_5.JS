@@ -30,3 +30,7 @@
                 netPay,
             };
          }
+// Step 7 Loop Through Employee Array
+         employees.forEach(emp=> {
+            console.log(processPayroll(emp));
+         });

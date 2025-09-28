@@ -8,3 +8,6 @@
     function calculateBasePay(hourlyRate,hoursWorked) {
         return hourlyRate * Math.min(hoursWorked,40)
     }
+// Step 4 Overtime pay
+    function calculateOvertimePay(hourlyRate,hoursWorked){
+        return hoursWorked > 40 ? (hoursWorked-40)*(hourlyRate * 1.5) :0;}

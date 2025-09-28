@@ -11,3 +11,6 @@
 // Step 4 Overtime pay
     function calculateOvertimePay(hourlyRate,hoursWorked){
         return hoursWorked > 40 ? (hoursWorked-40)*(hourlyRate * 1.5) :0;}
+// Step 5 Taxes
+        function CalculateTaxes(grossPay){
+            return grossPay * .15;}
